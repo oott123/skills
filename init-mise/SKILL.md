@@ -9,12 +9,13 @@ disable-model-invocation: true
 Adds the following to your `mise.toml`:
 
 ```toml
-[env]
+[[env]]
 _.file = [
-  ".env.default",
-  { path = ".env", optional = true, redact = true },
-  { path = ".secrets.json", optional = true, redact = true }
+  { path = ".env", optional = true }, # use `.env` for local only, non-sensitive values
+  { path = ".secrets.json", optional = true, redact = true } # use sops or plain json for secrets
 ]
+# set common variables in place, with a `default` value
+NODE_ENV = { default = "development" }
 
 [settings.sops]
 strict = false
