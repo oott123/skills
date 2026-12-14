@@ -51,9 +51,9 @@ EOF
 有后台监听的时候可以不用这些命令。
 
 ```bash
-todou agent can-i-follow                                               # ask first, then do what it prints
-todou issue watch 16 -p <proj> --since <cursor> --forever              # one issue
-todou question wait 16 <commentId> -p <proj> --forever                 # answers to one question comment
-todou spec push 16 <dir> -p <proj> --message "v2" --wait               # push, then wait for the verdict
-todou spec wait 16 -p <proj> [--since <cursor>]                        # re-enter that wait
+todou agent can-i-follow                                                    # ask first, then do what it prints
+todou issue watch <issue> -p <proj> --since <cursor> --forever              # one issue
+todou question wait <issue> <commentId> -p <proj> --forever                 # answers to one question comment
+todou spec push <issue> <dir> -p <proj> --message "v2" --wait               # push, then wait for the verdict
+todou spec wait <issue> -p <proj> [--since <cursor>]                        # re-enter that wait
 ```
