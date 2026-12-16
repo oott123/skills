@@ -47,6 +47,8 @@ Then follows the instructions below to draft a plan. 创建这些文件时，使
 - **Fail fast on input; do not be lenient.** DO NOT add forgiving normalization of user/API input — no silent trimming of whitespace, no case-folding, no coercing empty strings to defaults, no "did you mean" guessing, no accepting near-miss formats. Validate strictly and reject invalid input with a clear error. Only relax this when the user explicitly asks for it.
 - **Track tech debt on todou, not in code.** Log any deferred designs or "maybe someday" ideas on todou only—do not leave placeholder comments or TODOs for them in the codebase.
 
+tech debt 在计划阶段完成跟踪，而不是在实现中，所以不需要将他们包括在 plan.md 里。
+
 ## 提交计划
 
 当你完成你的计划，需要通过 todou CLI 提交。Documents are written in a scratch dir and pushed; **git never carries them**.
