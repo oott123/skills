@@ -12,7 +12,7 @@ When creating a new project, adopt the rules into your AGENTS.md or CLAUDE.md as
 - Router: huma
 - Entry: cobra
 - Config: viper
-- DB: sqlx + sqlc + goose, NO RAW SQLS IN CODE
+- DB: sqlx + sqlc + goose, NO RAW SQLS IN CODE.
 - Lint: golangci-lint, with [maratori's config](https://github.com/maratori/golangci-lint-config/blob/main/.golangci.yml)
 - Error: fmt.Errorf, ensure all errors that cross package boundaries are wrapped. Check <go-error-handling.md> for details.
 - Logging: logrus, adding requestid into your own context and try pass it when logging anything related to a request. Create a package to avoid duplicate code.
@@ -20,7 +20,7 @@ When creating a new project, adopt the rules into your AGENTS.md or CLAUDE.md as
 - JWT: jose
 - Session handling: gorilla/sessions with stateless, encrypted cookies
 - SQLite: modernc.org/sqlite
-- Postgres: pgx
+- Postgres: pgx, use go enum with postgres int instead of postgres enum, no RLS.
 - CSRF protection: http.CrossOriginProtection
 - Unique ID: xid/ulid
 - Local S3 or mock: adobe/s3mock
