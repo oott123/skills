@@ -65,9 +65,13 @@ DO NOT leak conversation, prompt, or iteration history into code comments, such 
 
 如果发现工作目录原有的代码就有明显的错误以至于影响你的测试，应该顺手改掉、单独提交，并在卡片上汇报你的发现和改动。
 
+开始工作前，如果你可以访问远端，检查远端是否有新的提交，如果有，先拉到本地再做。
+
 ## 完成工作
 
 将改动提交。如果当前在 master 上，那么就提交到 master，而不是新建分支。如果当前是一个在 worktree 上的 subagent，提交后让主 agent 合回 master。
+
+将工作推送到远端。如果推送因为权限而失败，也不视为任务失败。如果远端有新提交，通过 rebase 构建线性历史后再推送。不做 force push，不做 merge。
 
 将卡片置于 "Ready to Ship" 状态：
 
